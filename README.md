@@ -91,6 +91,13 @@
 4. Если ранее вы выносили кнопку макроса на панель инструментов в самом **CorelDRAW**, удалите её вручную.
 
 ---
+
+> [!TIP]
+> ### Поддержать проект (Donate)
+> Если программа оказалась полезной, вы можете поддержать её развитие добровольным пожертвованием:
+> * **USDT (сеть TRC-20 / TRON):** `TEkyXZEzYhKN1f3JXhuPz7bYrJ2hxjuiCS`
+
+---
 🌍 English Description
 
 Kurmelev-Nesting v.2.7 (x64) is a free, standalone offline auto-nesting macro for CorelDRAW 2020–2026+ (x64) designed for laser cutting, CNC routing, plotters, and engraving. It automatically arranges vector shapes, text curves, and frames on sheets with minimal material waste and an exact guaranteed clearance gap.
@@ -112,3 +119,14 @@ System Requirements
 
 > [!NOTE]
 > **English UI Version:** The current release features a Russian user interface. If there is community interest, an **English UI version** will be released! Feel free to star this repository or email your request directly to **sergeykurmelev@gmail.com**.
+
+ ---
+
+ 
+> [!TIP]
+> ### Support the Project (Donate)
+> If you find this program useful, you can support its further development with a voluntary donation:
+> * **USDT (TRC-20 / TRON network):** `TEkyXZEzYhKN1f3JXhuPz7bYrJ2hxjuiCS`
+
+
+
