@@ -15,7 +15,8 @@
 
 ---
 
-<img width="258" height="472" alt="image" src="https://github.com/user-attachments/assets/2f8c470e-077e-46a7-a4f5-6af6ffa4e17d" /> <img width="500" height="623" alt="Пример2_1" src="https://github.com/user-attachments/assets/361ad1b1-01ab-40da-ad29-d6bc6f7126a9" />
+<img width="258" height="472" alt="image" src="https://github.com/user-attachments/assets/2f8c470e-077e-46a7-a4f5-6af6ffa4e17d" /><img width="550" height="631" alt="Пример2_1" src="https://github.com/user-attachments/assets/6a02142e-00f5-4357-a378-9134faf5ba32" />
+
 
 
 ## 🟢 Системные требования
