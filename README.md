@@ -1,4 +1,6 @@
 # 🟢 Kurmelev-Nesting v.2.7 (x64)
+<img width="258" height="472" alt="image" src="https://github.com/user-attachments/assets/2f8c470e-077e-46a7-a4f5-6af6ffa4e17d" />
+
 
 Программа-макрос для автоматической раскладки векторных объектов, букв и рамок на лист в **CorelDRAW** с минимальным расходом материала и точным соблюдением зазора между деталями.
 
