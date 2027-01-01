@@ -77,3 +77,17 @@
 2. Запустите файл **`Uninstall_Kurmelev-Nesting.exe`** и подтвердите удаление.
 3. Дождитесь завершения очистки и сообщения об успешном удалении *(если в CorelDRAW установлен модуль VBA, утилита автоматически удалит модуль `KurmelevNesting` из него)*.
 4. Если ранее вы выносили кнопку макроса на панель инструментов в самом **CorelDRAW**, удалите её вручную.
+
+
+---
+
+## 🌍 English Description
+
+**Kurmelev-Nesting v.2.7 (x64)** is a free, standalone offline auto-nesting macro for **CorelDRAW 2020–2026+ (x64)** designed for laser cutting, CNC routing, plotters, and engraving. It automatically arranges vector shapes, text curves, and frames on sheets with minimal material waste and an exact guaranteed clearance gap.
+
+* **100% Free & Offline:** No registration, no activation keys, and no internet connection required.
+* **Key Features:** True-shape nesting, pocket interlocking for text/letters, fast zero-gap laser/plotter mode, guillotine column mode with frame-in-frame nesting, multi-set copy generation, and automatic multi-row sheet wrapping.
+* **System Requirements:** Windows 7 / 10 / 11 (x64), CorelDRAW 2020–2026+ (x64), and Microsoft Visual C++ 2015–2022 Redistributable (x64).
+
+> [!NOTE]
+> **English UI Version:** The current release features a Russian user interface. If there is community interest (feel free to star this repository or leave a request in **Issues**), an **English UI version** will be released!
