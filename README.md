@@ -78,6 +78,7 @@
 3. Дождитесь завершения очистки и сообщения об успешном удалении *(если в CorelDRAW установлен модуль VBA, утилита автоматически удалит модуль `KurmelevNesting` из него)*.
 4. Если ранее вы выносили кнопку макроса на панель инструментов в самом **CorelDRAW**, удалите её вручную.
 
+---
 🌍 English Description
 
 Kurmelev-Nesting v.2.7 (x64) is a free, standalone offline auto-nesting macro for CorelDRAW 2020–2026+ (x64) designed for laser cutting, CNC routing, plotters, and engraving. It automatically arranges vector shapes, text curves, and frames on sheets with minimal material waste and an exact guaranteed clearance gap.
