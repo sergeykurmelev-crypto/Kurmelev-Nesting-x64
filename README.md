@@ -15,7 +15,8 @@
 
 ---
 
-<img width="258" height="472" alt="image" src="https://github.com/user-attachments/assets/2f8c470e-077e-46a7-a4f5-6af6ffa4e17d" />
+<img width="258" height="472" alt="image" src="https://github.com/user-attachments/assets/2f8c470e-077e-46a7-a4f5-6af6ffa4e17d" /> <img width="664" height="544" alt="image" src="https://github.com/user-attachments/assets/72863492-5de6-4742-ba32-39b272b2d8bf" />
+
 
 ## 🟢 Системные требования
 
